@@ -1,5 +1,11 @@
 # dispatchit
 
+## 1.2.0
+
+### Minor Changes
+
+- [#3](https://github.com/webamboos/dispatchit-sdk/pull/3) [`4eed84e`](https://github.com/webamboos/dispatchit-sdk/commit/4eed84e52024f7ec4e02da9b3f2ba702106c530e) Thanks [@CosminGhiteaW](https://github.com/CosminGhiteaW)! - Require Hono v5 for the optional `hono` peer (`^5.0.0`). Dev and demo apps now use `hono@5.0.1`. Node engine bumped to `>=22.12.0` to match Hono 5.
+
 ## 1.1.0
 
 ### Minor Changes
